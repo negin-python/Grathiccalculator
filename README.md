@@ -1,13 +1,15 @@
-# ماشین حساب ساده
+# simple calculator 
 
-یک ماشین حساب گرافیکی ساده با پایتون و Tkinter
+a simple calculator application built with python and tkinter.
 
-## ویژگی‌ها
-- عملیات پایه: جمع، تفریق، ضرب، تقسیم
-- پشتیبانی از اعشار
-- دکمه Clear برای پاک کردن
-- نمایش خطا برای ورودی‌های نامعتبر
+## features
 
-## نحوه اجرا
-```bash
-python calculator.py
+- basic operation : addition , subtraction , multiplication, division
+- Decimal number support
+- clear button for delete
+- Error handling for invalid inputs
+
+## how to run
+```bash 
+python calculator_gui.py
+```
